@@ -1,0 +1,17 @@
+{
+  "name": "etl-tiendamusica",
+  "version": "1.0.0",
+  "description": "ETL del proyecto de data warehouse TiendaMusica - Grupo 4",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "prueba": "node prueba.js",
+    "prueba-motor": "node prueba_motor.js",
+    "prueba-consultas": "node prueba_consultas.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mssql": "^12.8.3",
+    "oracledb": "^26.0.0"
+  }
+}
